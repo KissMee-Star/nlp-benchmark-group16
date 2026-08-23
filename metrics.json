@@ -1,0 +1,110 @@
+{
+  "lr": {
+    "model": "Logistic Regression (Model 1)",
+    "accuracy": 0.8083,
+    "precision": 0.7937,
+    "recall": 0.8333,
+    "f1": 0.813,
+    "roc_auc": 0.8819,
+    "confusion_matrix": [
+      [
+        235,
+        65
+      ],
+      [
+        50,
+        250
+      ]
+    ]
+  },
+  "svm": {
+    "model": "Linear SVM (Model 2)",
+    "accuracy": 0.7967,
+    "precision": 0.7834,
+    "recall": 0.82,
+    "f1": 0.8013,
+    "roc_auc": 0.8717,
+    "confusion_matrix": [
+      [
+        232,
+        68
+      ],
+      [
+        54,
+        246
+      ]
+    ]
+  },
+  "best_model": "Logistic Regression (Model 1)",
+  "top_pos_lr": [
+    "great",
+    "love",
+    "excellent",
+    "nice",
+    "best",
+    "good",
+    "amazing",
+    "works",
+    "well",
+    "delicious",
+    "awesome",
+    "fantastic",
+    "loved",
+    "friendly",
+    "wonderful"
+  ],
+  "top_neg_lr": [
+    "bad",
+    "worst",
+    "poor",
+    "terrible",
+    "awful",
+    "waste",
+    "work",
+    "slow",
+    "stupid",
+    "disappointing",
+    "disappointed",
+    "disappointment",
+    "horrible",
+    "minutes",
+    "sucked"
+  ],
+  "top_pos_svm": [
+    "great",
+    "love",
+    "nice",
+    "loved",
+    "amazing",
+    "excellent",
+    "delicious",
+    "liked",
+    "perfect",
+    "fantastic",
+    "mouth",
+    "wonderful",
+    "works",
+    "awesome",
+    "friendly"
+  ],
+  "top_neg_svm": [
+    "bad",
+    "poor",
+    "worst",
+    "disappointment",
+    "terrible",
+    "started",
+    "awful",
+    "stupid",
+    "plug",
+    "fails",
+    "services",
+    "unfortunately",
+    "slow",
+    "minutes",
+    "none"
+  ],
+  "n_train": 2397,
+  "n_test": 600,
+  "vocab_size": 2297
+}
